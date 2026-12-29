@@ -125,6 +125,17 @@ flowchart LR
 
 ## 使い方
 
+### 導入
+
+[リリースページ](https://github.com/yoit-speculative/speculative-storyteller-skills/releases/latest)の「Assets」から `speculative-storyteller.zip` をダウンロードします。`speculative-storyteller.skill` は拡張子だけが違う同じ内容のファイルで、Claudeへのアップロードに使えます。自動で付く「Source code」はフォルダ構成が異なるため、使わないでください。
+
+- **Claude（Web・デスクトップ）**：[Plugins](https://claude.ai/plugins) の「Add」→「Upload plugin」で、ZIPファイルをそのままアップロードします。コード実行が有効になっている必要があります。
+- **Claude Code**：ZIPファイルを展開し、`speculative-storyteller` フォルダを `~/.claude/skills/` に置きます。
+
+`SKILL.md` は `references/` 内のファイルを参照します。手動で導入・更新する場合は、`SKILL.md` だけでなくフォルダごと置き換えてください。
+
+### 物語を生成する
+
 ```
 舞台：○○県●●市の郊外ニュータウン
 キーワード：老朽化するインフラと少子高齢化で縮む地域社会
